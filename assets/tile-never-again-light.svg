@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="150" viewBox="0 0 405 150" role="img" aria-label="Never Again: Incident memory for AI coding agents: a Rovo agent and an MCP server check changes against old postmortems.">
+<rect x="0.5" y="0.5" width="404" height="149" rx="14" fill="#ffffff" stroke="#e2e0ee"/>
+<rect x="0.5" y="18" width="4" height="40" rx="2" fill="#d9442a"/>
+<text x="18" y="38" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#15151d">Never Again</text>
+<text x="383" y="38" text-anchor="end" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#d9442a">↗</text>
+<text x="18" y="62" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b5b70">Incident memory for AI coding agents: a Rovo agent</text>
+<text x="18" y="80" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b5b70">and an MCP server check changes against old postmortems.</text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#d9442a">5 of 6 risky changes caught · 0 false alarms</text>
+<rect x="18" y="116" width="36.7" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="36.35" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">MCP</text><rect x="60.7" y="116" width="64.30000000000001" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="92.85000000000001" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">Node.js</text><rect x="131" y="116" width="50.5" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="156.25" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">Forge</text>
+</svg>

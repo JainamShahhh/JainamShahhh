@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="150" viewBox="0 0 405 150" role="img" aria-label="AgriReason-4B: Agronomy advisory model, released with its 26K-row open dataset on Hugging Face.">
+<rect x="0.5" y="0.5" width="404" height="149" rx="14" fill="#ffffff" stroke="#e2e0ee"/>
+<rect x="0.5" y="18" width="4" height="40" rx="2" fill="#4d7c0f"/>
+<text x="18" y="38" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#15151d">AgriReason-4B</text>
+<text x="383" y="38" text-anchor="end" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#4d7c0f">↗</text>
+<text x="18" y="62" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b5b70">Agronomy advisory model, released with its</text>
+<text x="18" y="80" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b5b70">26K-row open dataset on Hugging Face.</text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4d7c0f">model + dataset + side-by-side demo, all public</text>
+<rect x="18" y="116" width="91.9" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="63.95" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">fine-tuning</text><rect x="115.9" y="116" width="64.30000000000001" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="148.05" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">dataset</text><rect x="186.20000000000002" y="116" width="29.8" height="20" rx="10" fill="#f1f0f8" stroke="#e2e0ee"/><text x="201.10000000000002" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#5b5b70">HF</text>
+</svg>

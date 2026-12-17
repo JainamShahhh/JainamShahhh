@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="150" viewBox="0 0 405 150" role="img" aria-label="Gemma 4 coding agent: Kaggle-faithful eval harness on Modal plus held-out repos the model has never seen.">
+<rect x="0.5" y="0.5" width="404" height="149" rx="14" fill="#12121d" stroke="#262638"/>
+<rect x="0.5" y="18" width="4" height="40" rx="2" fill="#3de0ff"/>
+<text x="18" y="38" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#f4f4f6">Gemma 4 coding agent</text>
+<text x="383" y="38" text-anchor="end" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#3de0ff">↗</text>
+<text x="18" y="62" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7a7bc">Kaggle-faithful eval harness on Modal plus held-out</text>
+<text x="18" y="80" font-family="Inter, ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7a7bc">repos the model has never seen.</text>
+<text x="18" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#3de0ff">finding: run-to-run variance is the real headroom</text>
+<rect x="18" y="116" width="57.400000000000006" height="20" rx="10" fill="#1c1c2b" stroke="#262638"/><text x="46.7" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#a7a7bc">agents</text><rect x="81.4" y="116" width="50.5" height="20" rx="10" fill="#1c1c2b" stroke="#262638"/><text x="106.65" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#a7a7bc">evals</text><rect x="137.9" y="116" width="57.400000000000006" height="20" rx="10" fill="#1c1c2b" stroke="#262638"/><text x="166.60000000000002" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#a7a7bc">Kaggle</text>
+</svg>
